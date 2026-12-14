@@ -1,9 +1,13 @@
 {
   "plugins": {
     "nvim-dap-view": {
-      "rev": "210b2c0e4acc08aad23fbd5a7989dd0169f716d0",
+      "rev": "9006e21a7a7fe6e9d9f2543e714f49a829a729d1",
       "src": "https://github.com/igorlfs/nvim-dap-view",
       "version": "1.0.0 - 2.0.0"
+    },
+    "tree-sitter-mcfunction": {
+      "rev": "d96ad2794d2f3b21f146e3203546ab5776874dac",
+      "src": "https://github.com/bbfh-dev/tree-sitter-mcfunction"
     }
   }
 }
