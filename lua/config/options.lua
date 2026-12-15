@@ -7,7 +7,7 @@ vim.cmd("set shiftwidth=4")
 -- vim.g.mapleader = " "
 -- vim.env.CC = "gcc"
 
-vim.o.shell = "pwsh"
+vim.o.shell = "Powershell"
 vim.o.number = true
 
 vim.opt.termguicolors = true

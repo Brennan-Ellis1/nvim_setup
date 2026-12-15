@@ -18,3 +18,8 @@ vim.keymap.set('n', 'tmcpmutatorsetup', function()
     vim.cmd('%s/temp/\\=expand(\'%:p:h:h:t\')/g', { silent = true })
 end
 )
+vim.keymap.set('n', 'tmcpend', function()
+    vim.cmd('0r ~/AppData/Local/nvim/templates/mcfunction/end.mcfunction', { silent = true })
+    vim.cmd('%s/temp/\\=expand(\'%:p:h:h:t\')/g', { silent = true })
+end
+)
